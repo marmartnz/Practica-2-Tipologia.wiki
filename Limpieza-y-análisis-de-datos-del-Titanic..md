@@ -37,6 +37,10 @@ La carpeta **"Data"** contiene:
 
 Por último está el archivo **pdf** " Práctica 2 Tipología y Ciclo de la vida de Datos.pdf" con las respuestas, gráficos, etc..
 
+### Miembros del equipo.
+
+Este trabajo ha sido realizado por : Marta Martínez Romay.
+
 
   
 
