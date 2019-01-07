@@ -1,12 +1,12 @@
 UOC/ Práctica 2: Tipología y ciclo de vida de los datos.
 
 
-## Breve descripción.
+###  Breve descripción.
 
 Se trata y analiza un dataset con datos de pasajeros del Titanic que fue uno de los naufragios más terribles de la historia.
 Realizamos una limpieza de los datos y un análisis de los mismos (mediante técnicas de clustering, regresión, etc...) con la finalidad de predecir si un pasajero sobrevivió o no al naufragio.
 
-# **Código.**
+### Código.
 
 El código está hecho con el programa estádistico R y se necesita instalar los siguientes paquetes para su ejecución:
 
